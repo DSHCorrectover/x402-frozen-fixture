@@ -1,0 +1,33 @@
+{
+ "schema": "x402-frozen-testnet-fixture/v0.1",
+ "purpose": "offline cross-check against the measurement-reference profile: timestamp/inclusion claims kept separate from measurement correctness",
+ "measurement": {
+  "record": {
+   "network": "base-sepolia",
+   "transaction_hash": "0x6b92ccb1e99e9ceebd8012f40af46fcafb452716378f814994eacf3c97021b0d",
+   "block_hash": "0xa778a6584be81970a6512fdfac8e2e9bc8f3a75b1a050ddbe20ee1d0d55eecf4",
+   "block_number": 76774409,
+   "block_timestamp_unix": 1798276750,
+   "from": "0x2e8de3bae469e8ecf14b92c59b71b42a1e28d9d8",
+   "to": "0xc7ed5f570f6ca50078b0b359943cd57338de57b5",
+   "value_wei": 721000000000000,
+   "tx_type": "0x2",
+   "nonce": 221
+  },
+  "canonical_bytes_hex": "7b22626c6f636b5f68617368223a22307861373738613635383462653831393730613635313266646661633865326539626338663361373562316130353064646265323065653164306435356565636634222c22626c6f636b5f6e756d626572223a37363737343430392c22626c6f636b5f74696d657374616d705f756e6978223a313739383237363735302c2266726f6d223a22307832653864653362616534363965386563663134623932633539623731623432613165323864396438222c226e6574776f726b223a22626173652d7365706f6c6961222c226e6f6e6365223a3232312c22746f223a22307863376564356635373066366361353030373862306233353939343363643537333338646535376235222c227472616e73616374696f6e5f68617368223a22307836623932636362316539396539636565626438303132663430616634366663616662343532373136333738663831343939346561636633633937303231623064222c2274785f74797065223a22307832222c2276616c75655f776569223a3732313030303030303030303030307d",
+  "sha256": "e774951e49654c6a65f133b2ba3dec6a3015dd7db57431ea95bb8b4a07bde922",
+  "canonicalization": "RFC 8785-equivalent here: sorted keys, no whitespace, UTF-8, integers as decimal"
+ },
+ "inclusion": {
+  "claim": "the transaction identified above is included in the block identified above",
+  "block_hash": "0xa778a6584be81970a6512fdfac8e2e9bc8f3a75b1a050ddbe20ee1d0d55eecf4",
+  "transactions_root": "0xd1ced582af47c8bf15ae45aa084c093969c705b9f332dfe5800e1eb9aad77fe6",
+  "parent_hash": "0x013f8ed764c5d5150ca2ce0070c01a67327d267ed8fff25a5046fd55d6d98c53",
+  "block_gas_used": 2455979,
+  "verify_via": "any Base Sepolia RPC: eth_getTransactionReceipt(tx_hash) -> blockHash equals inclusion.block_hash; eth_getBlockByNumber(block_number) -> hash equals inclusion.block_hash and transactionsRoot equals inclusion.transactions_root"
+ },
+ "transaction_identifier": "0x6b92ccb1e99e9ceebd8012f40af46fcafb452716378f814994eacf3c97021b0d",
+ "submitted_by": "Guigui Wang (Correctover)",
+ "submitted_at": "2026-12-26T09:20:00Z",
+ "no_live_payment": true
+}
